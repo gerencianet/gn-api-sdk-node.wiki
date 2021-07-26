@@ -1,4 +1,5 @@
-# Cobranças via Boleto ou Cartão
+# Comandos disponíveis:
+Clique no comando desejado para acessar sua documentação.
 
 Comando | Descrição|
 |------------------------|--------------------------------------------------------------------------------------|
