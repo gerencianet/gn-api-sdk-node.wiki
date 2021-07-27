@@ -1,0 +1,2 @@
+- [Criar um Ticket de Suporte](https://sistema.gerencianet.com.br/tickets/criar/)
+- [Acessar a comunidade do Discord](https://sistema.gerencianet.com.br/tickets/criar/)
